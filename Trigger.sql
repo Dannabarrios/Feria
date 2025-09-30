@@ -40,3 +40,4 @@ BEGIN
     END IF;
 END $$
 DELIMITER ;
+>>>>>>> 068043b (indices)

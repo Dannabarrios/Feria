@@ -88,3 +88,4 @@ BEGIN
     SELECT LAST_INSERT_ID() AS idRegistro_creado;
 END $$
 DELIMITER ;
+>>>>>>> 068043b (indices)
